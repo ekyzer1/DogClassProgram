@@ -7,12 +7,13 @@ using namespace std;
 class Dog
 {
 
+    //Private data members
 private:
     string name;
     int age;
     string breed;
 
-
+//Getters and setters
 public:
     void setName(string dogName)
     {
@@ -44,6 +45,7 @@ public:
         return breed;
     }
 
+    //Bark Function
     void bark()
     {
         cout << "Woof! Woof!" << endl;
@@ -51,5 +53,23 @@ public:
 };
 int main()
 {
-    cout << "Hello World!\n";
+    //Created an object
+    Dog puppy;
+    puppy.setName("Oakley");  //My dogs name
+    puppy.setAge(3);  
+    puppy.setBreed("Labradoodle");
+
+    //Display
+    cout << "Dog Name: " << puppy.getName() << endl;
+    cout << "Dog Age: " << puppy.getAge() << endl;
+    cout << "Dog Breed: " << puppy.getBreed() << endl;
+
+    //Changed one attribute
+    puppy.setName("Tank");
+    cout << "New Dog Name: " << puppy.getName() << endl;
+
+    cout << " Dog Barking " << endl;
+    puppy.bark();
+
+    return 0;
 }
